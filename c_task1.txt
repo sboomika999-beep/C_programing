@@ -1,0 +1,35 @@
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    printf("Hello,World!"); 
+int a=3;
+a=567;
+    printf("\n%d",a);  
+float b=123.456; 
+ b=456.89;  
+     printf("\n%f",b); 
+char c='@';
+c='5';   
+    printf("\n%c",c);
+long int d=4578932;
+d=4321567;
+    printf("\n%ld",d);
+double e=23456.89756;
+e=435267.9870;
+    printf("\n%lf",e);
+    return 0;
+}
+int a=16;
+int b=4;
+a+=b;//a=a+b=16+4=20
+  printf("\n%d",a);//
+a-=b;//a=a-b=20-4=16
+  printf("\n%d",a);//
+a*=b;//a=a*b=16*4=64
+  printf("\n%d",a);//
+a/=b;//a=a/b=64/4=16
+  printf("\n%d",a);//
+a%=b;//a=a%b=7%4=3
+  printf("\n%d",a);//
